@@ -36,7 +36,6 @@ Centralizar e facilitar a tomada de decisão gerencial e operacional através de
 
 ## 📸 Preview das Telas
 
-> 💡 *Nota: Para que as imagens apareçam corretamente no seu repositório, crie uma pasta chamada `images` na raiz do projeto, salve suas capturas de tela nela e ajuste os nomes abaixo conforme necessário.*
 
 ### 🏠 Capa e Menu Principal
 ![Capa do Relatório](source/img/capa.png)
@@ -98,4 +97,3 @@ Centralizar e facilitar a tomada de decisão gerencial e operacional através de
 ## 👨‍💻 Autor
 
 Desenvolvido por **Robson Cerqueira**  
-*Front-End & Estruturação Técnica — MIS (2026)*
